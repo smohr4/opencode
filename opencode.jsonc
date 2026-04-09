@@ -1,7 +1,5 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  // Theme configuration
-  "theme": "one-dark",
   "autoupdate": true,
   "agent": {
     "build": {
@@ -20,5 +18,11 @@
       },
       "enabled": true
     }
+  },
+  "server": {
+    "port": 4096,
+    "hostname": "0.0.0.0",
+    "mdns": true,
+    "mdnsDomain": "opencode-edison.local"
   }
 }
